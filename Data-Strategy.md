@@ -1,0 +1,1 @@
+* Define how data is collected, stored, processed, and accessed, as well as maintaining data quality,security, and privacy
